@@ -59,6 +59,8 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
+    }
+
        // Infinite auto-scrolling "Beyond the Code" slider with auto text reveal
 (function () {
   const track = document.getElementById('beyondSlider');
